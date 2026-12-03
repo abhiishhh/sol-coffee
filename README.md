@@ -7,6 +7,8 @@ Explore different coffee styles, discover your coffee personality, and create yo
 
 soo, yeah this the info of my web like it has many intrective thing given below
 
+btw i use only stock image
+
 (sorry for grammatical mistake)
 
 ## Preview
@@ -42,7 +44,7 @@ coffee-experience/
 
 ## Live Demo
 
-[View Live Website](YOUR_DEPLOYED_WEBSITE_URL)
+[View Live Website](https://abhiishhh.github.io/sol-coffee/)
 
 ## Connect
 
