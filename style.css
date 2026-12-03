@@ -1,0 +1,752 @@
+:root {
+    --bg: #f5f0e7;
+    --paper: #fffdf8;
+    --ink: #211811;
+    --brown: #705039;
+    --muted: #897d70;
+    --line: #ded5c8;
+    --accent: #a77b52;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "DM Sans", sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+.navbar {
+    height: 84px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
+}
+
+.logo {
+    font-family: "Playfair Display", serif;
+    font-size: 35px;
+    font-weight: 700;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    gap: 36px;
+    font-size: 13px;
+}
+
+.nav-links a:hover,
+.text-link:hover {
+    color: var(--accent);
+}
+
+.nav-cta {
+    font-size: 12px;
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 6px;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.hero {
+    padding: 65px 7% 85px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.eyebrow {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--brown);
+    margin-bottom: 23px;
+}
+
+.hero h1 {
+    font:
+        600 clamp(65px, 8vw, 112px)/0.98 "Playfair Display",
+        serif;
+    letter-spacing: -5px;
+}
+
+h1 em,
+h2 em {
+    color: var(--brown);
+    font-weight: 500;
+}
+
+.hero-content>p {
+    max-width: 410px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 28px 0;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.btn {
+    border: 0;
+    padding: 16px 23px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.primary {
+    background: var(--brown);
+    color: white;
+}
+
+.primary:hover {
+    background: var(--brown);
+    transform: translateY(-3px);
+}
+
+.text-link {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.hero-note {
+    margin-top: 65px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+.dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #81936c;
+    margin-right: 9px;
+}
+
+.hero-image {
+    height: 570px;
+    position: relative;
+}
+
+.hero-image>img,
+.coffee-card img,
+.quiz-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-image>img {
+    border-radius: 48% 48% 5px 5px;
+}
+
+.image-label {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    background: var(--paper);
+    padding: 18px;
+}
+
+.image-label span,
+.image-label strong {
+    display: block;
+}
+
+.image-label span {
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: var(--muted);
+}
+
+.image-label strong {
+    font:
+        20px "Playfair Display",
+        serif;
+    margin-top: 5px;
+}
+
+.floating-note {
+    position: absolute;
+    right: -25px;
+    top: 80px;
+    background: var(--paper);
+    padding: 15px 19px;
+    font:
+        14px "Playfair Display",
+        serif;
+    box-shadow: 0 8px 30px #21181112;
+    transform: rotate(4deg);
+}
+
+.intro {
+    background: #e9dfd0;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.intro h2,
+.section-heading h2,
+.builder-heading h2,
+.quiz-content h2,
+.quote-section h2 {
+    font:
+        500 clamp(39px, 5vw, 62px)/1.15 "Playfair Display",
+        serif;
+    letter-spacing: -2px;
+}
+
+.intro p {
+    max-width: 480px;
+    margin: 20px auto 0;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.section {
+    padding: 105px 7%;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.section-count {
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 2px;
+}
+
+.coffee-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.coffee-card img {
+    height: 300px;
+    transition: transform 0.5s;
+}
+
+.coffee-card {
+    overflow: hidden;
+}
+
+.coffee-card:hover img {
+    transform: scale(1.04);
+}
+
+.coffee-info span {
+    font-size: 9px;
+    color: var(--brown);
+    letter-spacing: 1.5px;
+}
+
+.coffee-info h3 {
+    font:
+        25px "Playfair Display",
+        serif;
+    margin: 9px 0;
+}
+
+.coffee-info p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.personality {
+    background: #e9dfd0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+    align-items: center;
+}
+
+.quiz-image {
+    height: 570px;
+    position: relative;
+}
+
+.quiz-sticker {
+    position: absolute;
+    bottom: 25px;
+    right: -30px;
+    background: #b58a62;
+    color: white;
+    border-radius: 50%;
+    width: 115px;
+    height: 115px;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.4;
+    letter-spacing: 2px;
+    transform: rotate(12deg);
+}
+
+.quiz-content>p,
+.builder-heading>p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 400px;
+    margin: 20px 0 28px;
+}
+
+.quiz-area {
+    margin-top: 30px;
+    border-top: 1px solid var(--line);
+    padding-top: 25px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.quiz-progress span,
+.brew-summary span {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: var(--brown);
+}
+
+.progress-track {
+    height: 3px;
+    background: #d4c6b5;
+    margin: 12px 0 25px;
+}
+
+.progress-track div {
+    height: 100%;
+    background: var(--brown);
+    width: 20%;
+    transition: width 0.3s;
+}
+
+.quiz-area h3 {
+    font: 25px 'Playfair Display', serif;
+    margin-bottom: 20px;
+}
+
+.answers {
+    display: grid;
+    gap: 10px;
+}
+
+.answer {
+    text-align: left;
+    border: 1px solid #cfc1af;
+    background: transparent;
+    padding: 14px;
+    font-size: 12px;
+    transition: .2s;
+}
+
+.answer:hover {
+    background: var(--ink);
+    color: white;
+}
+
+.quiz-result {
+    padding: 22px;
+    background: var(--paper);
+    margin-bottom: 18px;
+}
+
+.quiz-result p {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+#restartQuiz {
+    margin-top: 15px;
+}
+
+.builder-heading {
+    text-align: center;
+}
+
+.builder-heading>p {
+    margin: 15px auto 40px;
+}
+
+.builder-box {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    background: var(--paper);
+    max-width: 1050px;
+    margin: auto;
+}
+
+.builder-preview {
+    background: #e9dfd0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 55px 20px;
+}
+
+.cup {
+    width: 165px;
+    height: 165px;
+    border-radius: 50%;
+    background: #fffdf8;
+    border: 12px solid #d4c6b5;
+    display: grid;
+    place-items: center;
+    position: relative;
+    box-shadow: 10px 15px 30px #21181120;
+}
+
+.cup::after {
+    content: '';
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    border: 10px solid #d4c6b5;
+    right: -38px;
+    border-radius: 0 25px 25px 0;
+}
+
+.cup-liquid {
+    width: 115px;
+    height: 115px;
+    border-radius: 50px;
+    background: #9a6540;
+    transition: .3s;
+}
+
+.builder-preview>span {
+    font: 23px 'Playfair', serif;
+    margin-top: 45px;
+}
+
+.builder-preview small {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--muted);
+    margin: 9px;
+}
+
+.builder-options {
+    padding: 45px;
+}
+
+.option-group {
+    margin-bottom: 30px
+}
+
+.option-group h3 {
+    font: 19px 'Playfair Display', serif;
+    margin-bottom: 14px;
+}
+
+.option-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.option {
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid var(--line);
+    padding: 11px 17px;
+    font-size: 11px;
+    transition: all 0.25s ease;
+}
+
+.option.active {
+    background: var(--ink);
+    color: white;
+    border-color: var(--ink);
+}
+
+.option:hover:not(.active) {
+    color: var(--brown);
+    border-color: var(--brown);
+}
+
+.brew-summary {
+    border-top: 1px solid var(--line);
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.brew-summary h3 {
+    font: 21px 'Playfair Display', serif;
+    margin-top: 8px;
+}
+
+.brew-message {
+    color: var(--brown);
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+.quote-section {
+    background: #241811;
+    color: #f5f0e7;
+    padding: 110px 20px;
+    text-align: center;
+}
+
+.quote-section .eyebrow {
+    color: #c8a47f;
+}
+
+.quote-section>span:last-child {
+    display: block;
+    margin-top: 30px;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #c8a47f;
+}
+
+footer {
+    padding: 45px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+footer p,
+footer>span {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+@media(max-width: 900px) {
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero {
+        gap: 35px;
+    }
+
+    .hero-image {
+        height: 450px;
+    }
+
+    .coffee-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .personality {
+        gap: 45px;
+    }
+
+    .quiz-image {
+        height: 450px;
+    }
+}
+
+@media(max-width: 650px) {
+    .navbar {
+        height: 70px;
+    }
+
+    .menu-toggle {
+        display: block;
+        border: none;
+        background: none;
+        font-size: 23px;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--paper);
+        padding: 25px 7%;
+        flex-direction: column;
+        z-index: 10;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 55px;
+    }
+
+    .hero h1 {
+        font-size: 76px;
+    }
+
+    .hero-image {
+        height: 400px;
+        margin: 0 15px;
+    }
+
+    .floating-note {
+        right: -12px;
+    }
+
+    .intro {
+        padding: 75px 20px;
+    }
+
+    .section {
+        padding: 75px 6%;
+    }
+
+    .section-heading {
+        gap: 15px;
+    }
+
+    .section-count {
+        display: none;
+    }
+
+    .coffee-grid {
+        gap: 25px 12px;
+    }
+
+    .cofee-card img {
+        height: 210px;
+    }
+
+    .coffee-info h3 {
+        font-size: 21px;
+    }
+
+    .coffee-info p {
+        font-size: 11px;
+    }
+
+    .personality {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .quiz-image {
+        height: 390px;
+        margin-right: 15px;
+    }
+
+    .quiz-sticker {
+        right: -15px;
+    }
+
+    .builder-box {
+        grid-template-columns: 1fr;
+    }
+
+
+    .builder-options {
+        padding: 30px 22px;
+    }
+
+    .brew-message {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+.coffee-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 22px;
+    width: 100%;
+}
+
+.coffee-card {
+    min-width: 0;
+    overflow: hidden;
+}
+
+.coffee-card img {
+    display: block;
+    width: 100%;
+    height: 280px !important;
+    object-fit: cover;
+    object-position: center;
+}
+
+.coffee-info {
+    padding-top: 18px;
+}
+
+.coffee-info h3 {
+    margin: 10px 0;
+}
+
+@media(max-width: 900px) {
+    .coffee-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media(max-width: 550px) {
+    .coffee-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 20px 12px;
+    }
+
+    .coffee-card img {
+        height: 190px !important;
+    }
+}

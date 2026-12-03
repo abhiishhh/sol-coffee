@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f0e7" />
+    <title>SŌL — The Coffee Club</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="#" class="logo">SŌL</a>
+      <div class="nav-links">
+        <a href="#">Discover</a>
+        <a href="#">Your Coffee</a>
+        <a href="#">Build Your Brew</a>
+        <a href="#">Our Story</a>
+      </div>
+      <a href="#personality" class="nav-cta">Find your brew</a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow">THE ART OF SLOWING DOWN · EST. 2026</span>
+          <h1>Find your <br />kind of <em>coffee</em></h1>
+          <p>
+            Some like it bold. Some like it sweet. Some just need a little
+            moment to themselves. Whatever your mood, there's a brew for that
+          </p>
+          <div class="hero-actions">
+            <a href="#discover" class="btn primary">Explore the coffee ↗</a>
+            <a href="#personality" class="text-link">Discover your taste</a>
+          </div>
+          <div class="hero-note">
+            <span class="dot"></span>
+            GOOD COFFEE. BETTER MOMENTS.
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1000&q=85"
+          />
+          <div class="image-label">
+            <span>01/ YOUR DAILY RITUAL</span>
+            <strong>Take a little pause</strong>
+          </div>
+          <div class="floating-note">Made for your mood ☕</div>
+        </div>
+      </section>
+
+      <section class="intro" id="story">
+        <span class="eyebrow">MORE THAN JUST A DRINK</span>
+        <h2>Coffee is a feeling.<br /><em>Make it yours</em></h2>
+        <p>
+          Forget the rules. Discover flavours, experiment with your favourites
+          and find the little ritual that makes your day.
+        </p>
+      </section>
+
+      <section class="discover section" id="discover">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">A WORLD IN YOUR CUP</span>
+            <h2>Meet your <em>new favourite.</em></h2>
+          </div>
+          <span class="section-count">01 — 04</span>
+        </div>
+
+        <div class="coffee-grid">
+          <article class="coffee-card">
+            <img
+              src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=700&q=85"
+              alt="Iced Latte"
+            />
+            <div class="coffee-info">
+              <span>01 / SMOOTH & SWEET</span>
+              <h3>Iced Latte</h3>
+              <p>Cool, creamy and effortlessly good.</p>
+            </div>
+          </article>
+
+          <article class="coffee-card">
+            <img
+              src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=700&q=85"
+              alt="Cappuccino"
+            />
+            <div class="coffee-info">
+              <span>02 / CLASSIC & BOLD</span>
+              <h3>Cappuccino</h3>
+              <p>A little foam, a lot of character.</p>
+            </div>
+          </article>
+
+          <article class="coffee-card">
+            <img
+              src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=700&q=85"
+              alt="Dark Roast"
+            />
+            <div class="coffee-info">
+              <span>03 / RICH & DEEP</span>
+              <h3>Dark Roast</h3>
+              <p>For those who mean business.</p>
+            </div>
+          </article>
+
+          <article class="coffee-card">
+            <img
+              src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=700&q=85"
+              alt="Matcha Latte"
+            />
+            <div class="coffee-info">
+              <span>04 / FRESH & CALM</span>
+              <h3>Matcha Latte</h3>
+              <p>Green, smooth and full of calm.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="personality section" id="personality">
+        <div class="quiz-image">
+          <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=85"
+          />
+          <span class="quiz-sticker">YOUR<br />COFFEE<br />ERA.</span>
+        </div>
+        <div class="quiz-content">
+          <span class="eyebrow">A LITTLE SELF DISCOVERY</span>
+          <h2>What's your<br />coffee <em>personality?</em></h2>
+          <p>
+            Five quick questions. One Coffee that feels like you. Let's find
+            your match.
+          </p>
+          <button class="btn primary" id="startQuiz">Take the quiz ↗</button>
+          <div id="quizArea" class="quiz-area hidden">
+            <div class="quiz-progress">
+              <span id="quizStep">QUESTION 1 OF 5</span>
+              <div class="progress-track">
+                <div id="progress"></div>
+              </div>
+            </div>
+            <h3 id="question"></h3>
+            <div id="answers" class="answers"></div>
+            <div id="quizResult" class="quiz-result hidden"></div>
+            <button id="restartQuiz" class="text-link hidden">
+              Try again ↻
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="builder section" id="builder">
+        <div class="builder-heading">
+          <span class="eyebrow">YOUR CUP, YOUR RULES.</span>
+          <h2>Build your <em>own brew.</em></h2>
+          <p>
+            Mix things up. your perfect coffee doesn't have to follow a recipe.
+          </p>
+        </div>
+
+        <div class="builder-box">
+          <div class="builder-preview">
+            <div class="cup">
+              <div class="cup-liquid" id="cupLiquid"></div>
+            </div>
+
+            <span id="previewName">Your Signature Latte</span>
+            <small>YOUR PERSONAL CREATION</small>
+          </div>
+          <div class="builder-options">
+            <div class="option-group">
+              <h3>01. Choose your coffee</h3>
+              <div class="option-buttons" data-group="coffee">
+                <button class="option active" data-value="Latte">Latte</button>
+                <button class="option" data-value="Espresso">Espresso</button>
+                <button class="option" data-value="Cold Brew">Cold Brew</button>
+              </div>
+            </div>
+            <div class="option-group">
+              <h3>02. Choose your milk</h3>
+              <div class="option-buttons" data-group="milk">
+                <button class="option active" data-value="Oat Milk">
+                  Oat Milk
+                </button>
+                <button class="option" data-value="Whole Milk">
+                  Whole Milk
+                </button>
+                <button class="option" data-value="Almond Milk">
+                  Almond Milk
+                </button>
+              </div>
+            </div>
+            <div class="option-group">
+              <h3>03. Sweetness level</h3>
+              <div class="option-buttons" data-group="sweetness">
+                <button class="option" data-value="No Sugar">No Sugar</button>
+                <button class="option active" data-value="Little Sweetness">
+                  Little
+                </button>
+                <button class="option" data-value="Extra Sweet">Extra</button>
+              </div>
+            </div>
+            <div class="brew-summary">
+              <div>
+                <span>YOUR CREATION</span>
+                <h3 id="brewName">Oat Milk Latte</h3>
+              </div>
+              <button class="btn primary" id="createBrew">
+                Create my brew ↗
+              </button>
+            </div>
+            <p class="brew-message" id="brewMessage"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="quote section">
+        <span class="eyebrow">A LITTLE REMINDER</span>
+        <h2>"Life happens.<br /><em>coffee helps.</em></h2>
+        <span>— THE SŌL PHILOSOPHY</span>
+      </section>
+    </main>
+
+    <footer>
+      <a href="#" class="logo">SŌL<span>.</span></a>
+      <p>Made for slow mornings & everything in between.</p>
+      <span>© 2026 SŌL COFFEE CLUB</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
