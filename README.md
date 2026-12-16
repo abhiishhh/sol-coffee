@@ -11,7 +11,6 @@ btw i use only stock image
 
 ## Preview
 
-<!-- Add your website screenshot here -->
 
 ![Website Preview](https://cdn.phototourl.com/anon/2026-12-03-26d3bb47-96f6-418a-befb-249c8736c4c9.png)
 
